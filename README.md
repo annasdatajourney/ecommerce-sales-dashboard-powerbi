@@ -3,7 +3,7 @@
 Power BI dashboard analysing real transactional e-commerce data (UK retailer, 2010–2011) to identify key revenue drivers, customer behaviour, and seasonality.
 
 ## Dashboard Preview
-![Dashboard](screenshots/dashboard_overview.png)
+![Dashboard](screenshots/dashboard_overview.jpg)
 
 ## Dataset
 Source: Kaggle – E-Commerce Data (“Online Retail”, UCI Machine Learning Repository mirror).  
