@@ -1,9 +1,17 @@
 # E-commerce Sales Dashboard (Power BI)
 
 ## Overview
-This project presents an interactive **Power BI dashboard** analysing real transactional e-commerce data from a UK-based online retailer (2010–2011).
 
-The dashboard was designed to help stakeholders quickly understand **revenue drivers, customer behaviour, product performance, and seasonality trends**.
+This project demonstrates a classic e-commerce sales performance analysis built in Power BI, focused on translating transactional data into clear, decision-ready business insights.
+
+Using real-world online retail data, the analysis explores revenue performance, average order value, product contribution, customer concentration, and seasonal sales trends.
+
+The primary objective was to identify key revenue drivers and structural patterns rather than produce a technically complex or over-engineered solution.
+
+Data preparation and modelling were completed in Power BI to ensure consistent KPIs, reliable aggregations, and intuitive filtering across time, products, customers, and countries.
+
+The final dashboard is designed for non-technical stakeholders to support commercial decision-making around product prioritisation, customer value, and seasonal planning.
+
 
 ---
 
