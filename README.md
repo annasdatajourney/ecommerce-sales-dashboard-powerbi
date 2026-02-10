@@ -65,6 +65,18 @@ without requiring advanced technical knowledge.
 
 ---
 
+
+## Skills Demonstrated
+
+- Data cleaning and transformation in Power Query  
+- Building analytical data models  
+- Creating DAX measures and KPIs  
+- Commercial and customer performance analysis  
+- Translating data into business insights  
+- Designing dashboards for non-technical users
+
+---
+
 ##  Analysis Approach
 
 The project followed a structured analytical process:
