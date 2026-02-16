@@ -2,15 +2,12 @@
 
 ## Overview
 
-This project demonstrates a practical e-commerce sales performance analysis built in Power BI, focused on translating transactional data into clear, decision-ready business insights.
+This project presents a business-focused e-commerce sales performance dashboard built in Power BI.
 
-Using real-world online retail data, the analysis explores revenue performance, average order value, product contribution, customer concentration, and seasonal sales trends.
+The objective was to translate transactional sales data into clear, decision-ready insights to support commercial planning, product prioritisation, and customer value management.
 
-The main objective was to identify key revenue drivers and structural patterns rather than create a technically complex or over-engineered solution.
+The dashboard was designed to balance analytical rigour with usability, ensuring that KPIs remain transparent, reproducible, and aligned with business logic.
 
-Data preparation and modelling were completed in Power BI to ensure consistent KPIs, reliable aggregations, and intuitive filtering across time, products, customers, and countries.
-
-The final dashboard is designed for non-technical stakeholders to support commercial decision-making around product prioritisation, customer value, and seasonal planning.
 
 ---
 
@@ -65,6 +62,14 @@ without requiring advanced technical knowledge.
 
 ---
 
+## Deliverables
+
+- Power BI dashboard (.pbix)
+- Cleaned and transformed dataset
+- Dashboard screenshots
+- Project documentation (README)
+
+---
 
 ## Skills Demonstrated
 
@@ -123,9 +128,17 @@ This ensured that the dashboard supports both exploration and decision-making.
 
 ---
 
-##  Notes
+## Repository Structure
 
-This project forms part of my professional data analytics portfolio and demonstrates practical Power BI, data modelling, and business insight skills.
+```
+e-commerce-sales-powerbi/
+│
+├── screenshots/
+│   └── dashboard_overview.jpg
+│
+├── e-commerce_dashboard.pbix
+└── README.md
+```
 
 ---
 
